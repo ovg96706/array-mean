@@ -1,0 +1,5 @@
+input_values = input("Введите числа, разделенные пробелами: ")
+numbers = list(map(float, input_values.split()))
+
+average = sum(numbers) / len(numbers) if numbers else 0
+print("Среднее значение:", average)
